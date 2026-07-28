@@ -1,0 +1,45 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styel.css">
+    <title>Student Information Card</title>
+</head>
+<body>
+    <div class="card">
+        <h1>Student Information Card</h1>
+        <div class="from">
+            <labal for="name">Name:</labal>
+            <input type="text" id="name" placeholder="Enter Student Name">
+        </div>
+        <div class="from">
+            <labal  for="age">Age:</labal>
+            <input type="number" id="age" placeholder="Enter Age">
+        </div>
+        <div class="from">
+            <labal for="grade">Grade:</labal>
+            <input type="number" id="grade" placeholder="Enter Grade">
+        </div>
+        <button id="btn">Show Result</button>
+        <div id="result"></div>
+    </div>
+    <section class="bonus">
+         <h2> onclick vs</h2>
+    <p>
+      The onclick property attaches a single event handler to an element,
+       meaning any new function assigned to it will overwrite the previous one. 
+    </p>
+    <br>
+    <h2>.addEventListener()</h2>
+    <p>addEventListener() allows you to attach multiple functions to the same event on
+       a single element without overriding existing ones. 
+       Easily removes specific functions using the built-in removeEventListener() method.
+       this flexibility, along with better separation of code concerns 
+      and support for event bubbling control,addEventListener()is the standard best practice
+       in modern JavaScript development.</p>
+
+    </section>
+    <script src="./script.js"></script>
+</body>
+</html>  
